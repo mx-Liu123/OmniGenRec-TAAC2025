@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-wheel-metadata/
+*.egg-info/
+dist/
+build/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs / outputs
+logs/
+tf_events/
+checkpoints/
+runs/
+*.log
+
+# Data (keep local only)
+data/
+datasets/
+outputs/
+
+# Pytest
+.pytest_cache/
+coverage.xml
+.coverage
+htmlcov/

@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a problem to help us improve
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction
+      description: Minimal steps, commands, and config to reproduce.
+      placeholder: |
+        python main.py ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Relevant logs, stack traces, or screenshots.
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: Python, PyTorch, CUDA, OS, GPU
+

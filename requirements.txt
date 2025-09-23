@@ -1,0 +1,6 @@
+numpy>=1.23
+tqdm>=4.66
+torch>=2.2
+tensorboard>=2.12
+orjson>=3.9
+pytest>=7.4
