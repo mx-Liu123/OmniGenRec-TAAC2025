@@ -12,8 +12,6 @@ Key progress (from competition reproduction):
 - HR@10: 0.036 → 0.109
 - NDCG@10: 0.017 → 0.056
 
-See `AGENT.md` for detailed background, conventions, and roadmap.
-
 ## Quickstart
 
 - Python: 3.10+
@@ -64,7 +62,6 @@ Required dataset files (see `dataset.py`):
 - `muon.py` — Muon optimizer implementation
 - `valid_hr_ndcg.py` — evaluation (HR@K, NDCG@K)
 - `run.sh` — platform integration script
-- `AGENT.md` — design constraints and collaboration guidelines
 
 ## Development
 
