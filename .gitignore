@@ -35,3 +35,8 @@ outputs/
 coverage.xml
 .coverage
 htmlcov/
+
+# Local-only files (keep untracked)
+push.sh
+pull.sh
+AGENT.md

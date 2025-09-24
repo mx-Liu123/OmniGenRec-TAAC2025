@@ -7,6 +7,7 @@ A minimal but serious, reproducible codebase for the Tencent Ads Algorithm Compe
 - Data pipeline and metrics utilities (`dataset.py`, `valid_hr_ndcg.py`)
 - Model and optimizer modules (`model.py`, `muon.py`)
 - Simple shell runner for platform integration (`run.sh`)
+- Reproduces key components from Zhang et al. (2025): Ranking‑Driven Enhance and Gradient‑Guided Adaptive Weighter (see Paper Reference).
 
 Key progress (from competition reproduction):
 - HR@10: 0.036 → 0.109
@@ -79,6 +80,12 @@ pytest -q
 - Logs: TensorBoard events and JSON logs are written under the log paths returned by `setup_paths()`
 - Checkpoints: see `TRAIN_CKPT_PATH` or local path in `main.py`
 
+## Paper Reference
+
+- This repo reproduces two techniques from the following work:
+  - Zhang, Luankang; Song, Kenan; Lee, Yi; Guo, Wei; Wang, Hao; Li, Yawen; Guo, Huifeng; Liu, Yong; Lian, Defu; Chen, Enhong (2025). "Killing Two Birds with One Stone: Unifying Retrieval and Ranking with a Single Generative Recommendation Model". DOI: 10.1145/3726302.3730017.
+- Implementations: “Ranking‑Driven Enhance” and “Gradient‑Guided Adaptive Weighter”.
+
 ## License
 
 This project is licensed under the Apache License 2.0. See `LICENSE`.
@@ -86,4 +93,3 @@ This project is licensed under the Apache License 2.0. See `LICENSE`.
 ## Citation
 
 If you use this repository, please cite: “OmniGenRec (Tencent Advertising Competition 2025)”.
-
